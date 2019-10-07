@@ -28,7 +28,6 @@
 
 ## Historias de usuario en tareas
 
-
 ### 1. Como usuario quiero agregar documentos a la biblioteca
 
 * Buscar documento
