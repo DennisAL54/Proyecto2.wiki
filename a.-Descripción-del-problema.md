@@ -1,1 +1,1 @@
-a
+Para este proyecto se nos pidió diseñar un programa tipo "text finder", el cual debe encontrar y resaltar texto de documentos añadidos e indexados en una biblioteca. El programa deberá también permitir el acceso del usuario a los documentos que contengan la palabra buscada
