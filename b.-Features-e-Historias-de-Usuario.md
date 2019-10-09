@@ -101,6 +101,8 @@
 * Ordenar de acuerdo a su tamaño
 * Mostrar 
 
+## Historias de usuario por criticalidad
+
 
 
 
