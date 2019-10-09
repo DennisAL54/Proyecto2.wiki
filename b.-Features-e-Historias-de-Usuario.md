@@ -103,7 +103,7 @@
 
 ## Historias de usuario por criticalidad
 
-https://user-images.githubusercontent.com/28927252/66447875-de347e00-ea0c-11e9-8154-16747e6d66cd.png
+[https://user-images.githubusercontent.com/28927252/66447875-de347e00-ea0c-11e9-8154-16747e6d66cd.png]
 
 
 
