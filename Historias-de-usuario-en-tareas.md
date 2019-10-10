@@ -1,0 +1,72 @@
+### 1. Como usuario quiero agregar documentos a la biblioteca
+
+* Buscar documento
+* Tomar documento
+* Agregar documento
+* Guardar documento
+
+### 2. Como usuario quiero agregar carpetas a la biblioteca
+
+* Buscar carpeta
+* Tomar carpeta
+* Agregar carpeta
+* Obtener documentos dentro de la carpeta
+* Guardar
+
+### 3. Como usuario quiero eliminar un archivo
+
+* Tomar archivo
+* Eliminar archivo
+
+### 4. Como usuario quiero indexar los documentos
+
+* Tomar documentos de la biblioteca
+* Parsear documentos
+* Generar árbol
+* Generar listas de ocurrencias
+
+### 5. Como usuario quiero buscar texto
+
+* Tomar texto de entrada
+* Buscar texto
+* Mostrar resultado
+
+### 6. Como usuario quiero ver las extractos de las palabras o frases con su texto circundante
+
+* Tomar texto buscado
+* Tomar texto adyacente
+* Mostrar
+
+### 7. Como usuario quiero ver las palabras/frases resaltadas con color
+
+* Tomar palabras/frases
+* Subrayar texto tomado
+* Mostrar
+
+### 8. Como usuario quiero abrir el documento
+
+* Tomar palabras
+* Tomar documento
+* Buscar palabras en el documento
+* Abrir documento en donde estén las palabras
+
+### 9. Como usuario quiero ver el orden de los archivos por nombre
+
+* Tomar los archivos de la biblioteca
+* Tomar nombres de los archivos
+* Ordenar alfabéticamente
+* Mostrar
+
+### 10. Como usuario quiero ver el orden de los archivos por fecha
+
+* Tomar los archivos de la biblioteca
+* Obtener fecha de los archivos
+* Ordenar de acuerdo a su fecha
+* Mostrar
+
+### 11. Como usuario quiero ver el orden de los archivos por tamaño
+
+* Tomar los archivos de la biblioteca
+* Obtener tamaño de los archivos
+* Ordenar de acuerdo a su tamaño
+* Mostrar 
