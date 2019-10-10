@@ -1,4 +1,4 @@
-## Primera Iteración
+## Primera Iteración (17 de octubre)
 
 * Buscar documento
 * Tomar documento
@@ -25,7 +25,7 @@
 * Buscar palabras en el documento
 * Abrir documento en donde estén las palabras
 
-## Segunda iteración
+## Segunda iteración (22 de octubre)
 
 * Tomar texto buscado
 * Tomar texto adyacente
@@ -46,7 +46,7 @@
 * Ordenar de acuerdo a su tamaño
 * Mostrar 
 
-## Tercera Iteración
+## Tercera Iteración (27 de octubre)
 
 * Tomar archivo
 * Eliminar archivo
