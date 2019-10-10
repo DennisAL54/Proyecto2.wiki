@@ -1,0 +1,1 @@
+![](https://github.com/DennisAL54/Proyecto2/blob/master/Diagrama2.jpg)
