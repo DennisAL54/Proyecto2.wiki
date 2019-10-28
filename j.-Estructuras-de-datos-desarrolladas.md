@@ -1,0 +1,2 @@
+* Se utiliza un árbol de búsqueda binario para la indexación de todos los documentos de la carpeta files
+* Se utiliza una lista simplemente enlazada para la realización de la lista de ocurrencias perteneciente a cada elemento del árbol binario
